@@ -2,3 +2,4 @@
 .idea/
 *.txt
 *.class
+.DS_STORE
